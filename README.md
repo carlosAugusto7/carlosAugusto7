@@ -2,9 +2,17 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,100:539BF5&height=200&section=header&text=Carlos%20Augusto&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20in%20Progress&descAlignY=58&descSize=18" width="100%" alt="Carlos Augusto - GitHub Banner"/>
 
-<a href="#português">🇧🇷 Português</a> · <a href="#english">🇺🇸 English</a>
+<br/>
+
+<a href="#português">🇧🇷 Português</a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="#english">🇺🇸 English</a>
+
+<br/><br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=539BF5&center=true&vCenter=true&width=650&lines=Software+Developer+in+Progress;Back-end+Development+%7C+Java;Software+Architecture+%7C+Data;Always+Learning+%2C+Always+Building" alt="Typing SVG"/>
+
+<br/>
 
 <a href="https://github.com/carlosAugusto7">
   <img src="https://img.shields.io/badge/GitHub-carlosAugusto7-181717?style=for-the-badge&logo=github" alt="GitHub"/>
@@ -71,8 +79,8 @@ Organizo minhas tecnologias de acordo com os conhecimentos adquiridos na gradua�
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white" alt="Eclipse IDE"/>
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code"/>
-  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA"/>
 </p>
 
 ## 🚀 Projetos em destaque
@@ -195,8 +203,8 @@ My knowledge comes from academic studies and personal projects, with different l
 
 - Git
 - GitHub
+- Eclipse IDE
 - Visual Studio Code
-- IntelliJ IDEA
 
 ## 🚀 Featured projects
 
@@ -227,4 +235,3 @@ Currently expanding my knowledge in Java, Spring Boot, object-oriented programmi
 I'm looking for opportunities to grow professionally in technology, collaborate on projects, and turn knowledge into real-world solutions.
 
 [LinkedIn](https://www.linkedin.com/in/carlos-augusto7/) · [GitHub](https://github.com/carlosAugusto7)
-
